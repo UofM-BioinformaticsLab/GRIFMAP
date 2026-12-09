@@ -349,8 +349,8 @@ def pair_gene(hmmerOrgResults):
 def combined_list(bestInfernalResults, bestHmmerResults):
     
     #creating our combined dataframe list with the column info we want to keep
-    #combinedDF = pd.DataFrame(columns=['# target name', 'query name', 'from', 'to', 'E-value', 'score', 'Possible Twin-tron found', 'Start', 'End'])    
-    combinedDF = pd.DataFrame(columns=['# target name', 'query name', 'from', 'to', 'E-value', 'score', 'Possible Twin-tron found'])    
+    #combinedDF = pd.DataFrame(columns=['# target name', 'query name', 'from', 'to', 'E-value', 'score', 'Possible Twintron found', 'Start', 'End'])    
+    combinedDF = pd.DataFrame(columns=['# target name', 'query name', 'from', 'to', 'E-value', 'score', 'Possible Twintron found'])    
 
     
     #looping through our dataframe list of bestInfernalResults and take the necessary data 
