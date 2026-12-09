@@ -35,7 +35,7 @@ Begin by cloning this repository and making it your working directory.
 
 ### Main output table of the test example
 
-| target name     | query name   | from   | to   | E-value   | score   | Possible Twin-tron found   |
+| target name     | query name   | from   | to   | E-value   | score   | Possible Twintron found   |
 |-----------------|--------------|--------|------|-----------|---------|----------------------------|
 | --------------- | ------------ | ------ | ---- | --------- | ------- | -------------------------- |
 | cox1            | Graphilbum   | 3      | 734  | 4.1e-233  | 770.2   | -                          |
